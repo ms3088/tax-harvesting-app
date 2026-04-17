@@ -1,0 +1,91 @@
+/* src/components/HoldingsTable.css */
+
+.table-wrapper {
+  margin-top: 26px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* TABLE */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* HEADER */
+thead {
+  background: rgba(255,255,255,0.06);
+}
+
+th {
+  text-align: left;
+  padding: 14px;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #cbd5e1;
+  letter-spacing: 0.6px;
+}
+
+/* ROWS */
+td {
+  padding: 14px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+/* ROW HOVER (3D LIFT) */
+tr {
+  transition: all 0.25s ease;
+}
+
+tr:hover {
+  background: rgba(59,130,246,0.08);
+  transform: scale(1.01);
+}
+
+/* SELECTED ROW */
+.selected-row {
+  background: rgba(59,130,246,0.15) !important;
+}
+
+/* ASSET */
+.asset {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.asset img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* TEXT */
+.coin {
+  font-weight: 600;
+}
+
+.coin-name {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* SUB */
+.sub {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* CHECKBOX */
+input[type="checkbox"] {
+  transform: scale(1.15);
+  cursor: pointer;
+  accent-color: #3b82f6;
+}
